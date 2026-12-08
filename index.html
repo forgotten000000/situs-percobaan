@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toko Keren Saya</title>
+    <style>
+        * {
+          box-sizing: border-box; /* Rahasia agar ukuran tombol & kartu sama rata presisi */
+        }
+
+        body {
+            font-family: 'Segoe UI' , sans- serif;
+            text-align: center;
+            /* Background gradasi malam elegan dengan sentuhan neon */
+            background: linear-gradient(125deg, #0f2027, #203a43, #2c5364);
+            color: white;
+            min-height: 100vh;
+            margin: 0;
+            padding: 30px 15px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+            /* Efek kaca buram (Glassmorphism) */
+            .kartu {
+                background: rgba(255, 255, 255, 0.1);
+                backdrop-filter: blur(12px);
+                border: 1px solid rgba(255, 255, 255, 0.25);
+                width: 100%;
+                max-width: 380px;
+                padding: 30px 24px;
+                border-radius: 20px;
+                box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+            }
+
+            .foto-profil {
+                width: 105px;
+                height: 105px;
+                border-radius: 50%;
+                border: 3px solid #38ef7d;
+                object-fit: cover;
+                margin-bottom: 10px;
+            }
+
+            /*Elemen Baru 1: Label Status / Verifikasi */
+            .badge {
+                display: inline-block;
+                background: rgba(56, 239, 125, 0.2);
+                color: #38ef7d;
+                font-size: 12px;
+                font-weight: bold;
+                padding: 4px 12px;
+                border-radius: 20px;
+                margin-bottom: 8px;
+            }
+
+            h1 {
+                margin: 5px 0;
+                font-size: 24px;
+            }
+
+            p {
+                font-size: 14px;
+                color: #d1e8e2;
+                margin-bottom: 20px;
+            }
+
+            /* Elemen Baru 2: Kartu produk Unggulan */
+            .produk-box {
+                background: rgba(0, 0, 0, 0.25);
+                border-radius: 14px;
+                padding: 12px 15px;
+                margin-bottom: 20px;
+                text-align: left;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+            }
+
+            .produk-info h4 {
+                margin: 0 0 4px 0;
+                font-size: 15px;
+                color: #fff;
+            }
+
+            .produk-info span {
+                font-size: 13px;
+                color: #38ef7d;
+                font-weight: bold;
+            }
+
+            .btn-beli {
+                background: white;
+                color: #203a43;
+                padding: 7px 14px;
+                border-radius: 8px;
+                text-decoration: none;
+                font-size: 12px;
+                font-weight: bold;
+            }
+
+            /* Semua Tombol Sama Rata (Widht 100%) */
+            .tombol {
+                display: block;
+                width: 100%;
+                margin: 12px 0;
+                padding: 14px;
+                color: white;
+                text-decoration: none;
+                border-radius: 12px;
+                font-weight: bold;
+                font-size: 15px;
+                transition: 0.2s;
+            }
+
+            .tombol:hover {
+                transform: translateY(-2px);
+                filter: brightness(1.1);
+            }
+
+            .wa { background: linear-gradient(90deg, #11998e, #38ef7d); color: #0b2218; }
+            .shopee { background: linear-gradient(90deg, #ff512f, #f09819); }
+            .ig { background: linear-gradient(90deg, #833ab4, #fcb045); }
+
+            .info-buka {
+                margin-top: 20px;
+                font-size: 12px;
+                background-color: rgba(0, 0, 0, 0.25);
+                padding: 10px;
+                border-radius: 10px;
+                color: #cfd8dc;
+            }
+         </style>
+     </head>
+     <body>
+
+        <div class="kartu">
+        <img src="Screenshot 2026-12-06 093609.png" alt="Foto Profil" class="foto-profil"><br>
+   
+        <!-- Elemen Baru 1: Badge -->
+        <div class="badge">Toko Terpercaya Fast Response</div>
+
+        <h1>Toko Keren Saya</h1>
+        <p>Selamat Datang! Silahkan pilih promo atau hubungi kami lewat tombol di bawah:</p>
+
+        <!-- Elemen Baru 2: Sorotan Produk Promo -->
+         <div class="produk-box">
+            <div class="produk-info">
+                <h4> Paket Promo Spesial</h4>
+                <span>Rp35.000 (Gratis Ongkir)</span>
+            </div>
+            <a href="https://wa.me/6285668186255" target="_blank" class="btn-beli">Pesan</a>
+         </div>
+
+
+         <!-- Semua Tombol Sudah Sama Rata & Link WA Anti-Error -->
+          <a href="https://wa.me/6285668186255" target="_blank" class="tombol wa">Chat WhatsApp</a>
+          <a href="https://shopee.co.id/nabilzz_1507" target="_blank" class="tombol shopee">Belanja di Shopee</a>
+          <a href="https://instagram.com/nabilzz_1507" target="_blank" class="tombol ig">Follow Instagram</a>
+
+          <div class="info-buka">
+              Buka Setiap Hari: 08.00 - 22.00 WIB<br>
+              Pengiriman Seluruh Indonesia
+          </div>
+        </div>
+
+        </body>
+        </html>
